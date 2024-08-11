@@ -1,7 +1,7 @@
 ### Hey, Welcome! This is the page about our current development status, mostly in regards to mod versions and supported versions of the game.
 
 # Supported Game Versions
-> ## 1.21.1 | In Progress - NeoForge👷🏼‍♀️
+> ## 1.21.1 | Available 🟩
 > ***
 > ## 1.21 | In Progress - NeoForge 👷🏼‍♀️
 > ***
